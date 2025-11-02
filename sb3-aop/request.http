@@ -1,0 +1,18 @@
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "id": 1,
+  "username": "pblgllgs",
+  "email": "pbl.gllgs@gmail.com"
+}
+
+###
+GET localhost:8080/users
+###
+
+GET localhost:8080/users/1
+
+###
+
+GET localhost:8080/messages
